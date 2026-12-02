@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+/data/
+/server/data/
+*.db
+*.db-wal
+*.db-shm
+master.key
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Android / Gradle build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
